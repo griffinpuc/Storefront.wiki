@@ -1,3 +1,7 @@
+<!-- Link to guide: https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf -->
+<!-- Wiki worked on by Griffin -->
+<!-- Project code by Erin and Griffin -->
+
 ![logo](https://i.imgur.com/DlgFFr2.png)
 
 ### Table of Contents
