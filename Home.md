@@ -38,7 +38,7 @@
 **Not planned to include but wished we could:**
 - [ ] Incorporate session states for Admins
 - [ ] Incorporate session states so users can save carts
-- [ ] 
+- [ ] ...
 
 &nbsp;
 &nbsp;
