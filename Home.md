@@ -30,14 +30,14 @@
 - [x] SQL server storing encrypted login credentials and inventory
 - [x] Easily updating, removing, and adding items to the inventory
 - [x] Export and import product data to switch between inventory
-
-**Planned in final version:**
 - [ ] Manage inventory versions and save states
 - [ ] Sort inventories by category, price, and availability
+
 
 **Not planned to include but wished we could:**
 - [ ] Incorporate session states for Admins
 - [ ] Incorporate session states so users can save carts
+- [ ] 
 
 &nbsp;
 &nbsp;
