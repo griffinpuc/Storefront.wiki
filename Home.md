@@ -18,7 +18,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Storefront was designed as a simple online store management system, used by both administrators and customers. A single owner is able to perform inventory actions including adding, removing, and editing various products. This was made for a school project and includes only what we could design within the time we had.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The front end of the website displays the store's current inventory which the customers are able to sort through in various ways such as categories, price, and availability. Most core features are added however there are more that are planned as we progress development.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The front end of the website displays the store's current inventory which the customers are able to sort through in various ways such as categories, price, and availability. Most core features are added however there are more that are planned as development progresses.
 
 &nbsp;
 &nbsp;
