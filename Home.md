@@ -32,7 +32,7 @@
 - [x] Export and import product data to switch between inventory
 - [ ] Manage inventory versions and save states
 - [x] Sort inventories by category
-- [ ] Sort inventories by price
+- [x] Sort inventories by price
 - [ ] Change name and colors of top banner
 
 
