@@ -47,7 +47,7 @@
 ### Index behavior
 -----------------------------
 
-![index](https://i.imgur.com/ICs0x9u.png)
+![index](https://i.imgur.com/F7VLenH.png)
 
 &nbsp;&nbsp;&nbsp;&nbsp;The home page of the website displays all of the items in the inventory. Included in this is the image, name, category, and price of each product. Planned features for this section include expandable product menus, sorting inventories in various ways, and adding items to your cart.
 
