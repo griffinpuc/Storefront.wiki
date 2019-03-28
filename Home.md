@@ -47,7 +47,7 @@
 ### Index behavior
 -----------------------------
 
-![index](https://i.imgur.com/nt4iKZJ.png)
+![index](https://i.imgur.com/ICs0x9u.png)
 
 &nbsp;&nbsp;&nbsp;&nbsp;The home page of the website displays all of the items in the inventory. Included in this is the image, name, category, and price of each product. Planned features for this section include expandable product menus, sorting inventories in various ways, and adding items to your cart.
 
@@ -57,6 +57,6 @@
 ### Admin panel behavior
 -----------------------------
 
-![index](https://i.imgur.com/8FdOlKC.png)
+![index](https://i.imgur.com/0JQeavZ.png)
 
   Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
